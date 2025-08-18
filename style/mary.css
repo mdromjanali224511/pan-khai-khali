@@ -1,0 +1,150 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.maxwidth{
+    width: 800px;
+    margin: 0 auto;
+}
+.mary{
+    color: rgb(218, 103, 9);
+}
+.mar{
+    font-size: 50px;
+}
+.ul{
+    display: flex;
+    align-items: center;
+}
+.dark{
+    color: darkgray;
+}
+.ul li{
+    list-style: none;
+margin-right: 40px;
+}
+nav{
+    justify-content: space-between;
+    display: flex;
+    margin: 0 120px;
+  
+}
+
+.ul a{
+    text-decoration: none;
+    
+}
+.button{
+    background: tomato;
+    padding: 15px 20px;
+    color: lightcyan;
+    border-radius: 5px;
+    border: none;
+    font-size: 20px;
+    
+}
+.lekha{
+    max-width: 300px;
+    color:darkgrey;
+    text-align: justify;
+}
+.profile{
+    width: 250px;
+}
+
+
+.imagesoholekha{
+    display: flex;
+    justify-content: space-between;
+    margin: 0 70px 0 120px;
+}
+.bgim{
+    background-image: url(../images/developer.png) ,url('../images/header_bg.png');
+    background-repeat: no-repeat;
+background-position: top left, bottom right;
+
+}
+/* baner */
+.midil{
+    width: 700px;
+    padding: 30px 50px;
+  background: rgb(153, 132, 95);
+  margin-top: 50px;
+}
+.prodan{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+    text-align: center;
+ 
+}
+.banererlekha{
+    text-align: center;
+}
+.h{
+    margin-bottom: 10px;
+}
+.doiprodan{
+    margin-top: 50px;
+   text-align: center;
+   margin-bottom: 100px;
+    
+}
+/* prodan2 */
+.prodan2{
+    display: flex;
+    
+}
+.sub{
+margin-top: 10px;
+}
+.icon{
+    color: red;
+    font-size: 50px;
+}
+.h3{
+    display: flex;
+   gap: 15px;
+}
+.resume{
+    
+    text-align: center;
+}
+.partresum{
+    margin: 15px 0;
+    background: whitesmoke;
+   box-shadow: 0px 6px 50px 0px rgba( 0, 0, 0, 0.06);
+   padding: 15px;
+}
+.str ,.prea{
+    color: darkgray;
+}
+.dot{
+    text-align: center;
+    font-size: 30px;
+}
+/* footer */
+.fulbg{
+    background: #fff8ff;
+    height: 500px;
+}
+.arekta{
+   display: flex; 
+   gap: 30px;
+   padding-top: 50px;
+}
+
+footer input[type="text"], footer input[type="email"], footer textarea{
+     display: block;
+       width: 100%;
+       padding: 6px 20px;
+       color: white;
+       border: none;
+       margin-bottom: 20px;
+    
+}
+.headlekha{
+    margin-bottom: 20px;
+    font-weight: 800px;
+
+}
